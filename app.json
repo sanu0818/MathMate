@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "math-helper",
+    "name": "MathMate",
     "slug": "math-helper",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -24,7 +24,24 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "server"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "MathMate needs access to your photos so you can upload pictures of math problems.",
+          "cameraPermission": "MathMate needs access to your camera so you can take pictures of math problems.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "mathmate",
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
